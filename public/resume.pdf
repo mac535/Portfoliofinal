@@ -1,5 +1,4 @@
 %PDF-1.4
-% PLACEHOLDER RESUME PDF — Replace d:\portfolio\public\resume.pdf with Maria Alex Chakola's actual placement resume PDF.
 1 0 obj
 << /Type /Catalog /Pages 2 0 R >>
 endobj
@@ -7,34 +6,120 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 148 >>
+<< /Length 7549 >>
 stream
-BT
-/F1 16 Tf
-72 700 Td
-(Maria Alex Chakola - Resume Placeholder) Tj
-0 -28 Td
-/F1 11 Tf
-(Replace public/resume.pdf with your final placement PDF.) Tj
-ET
+BT /F2 15.00 Tf 219.48 754.00 Td (MARIA ALEX CHAKOLA) Tj ET
+BT /F1 9.00 Tf 172.53 741.00 Td (Full-Stack Developer | Application Support & Delivery | Mobile & IoT) Tj ET
+BT /F1 8.40 Tf 117.08 730.00 Td (Kochi | +91 8078907618 | mariaalexchakola@gmail.com | linkedin.com/in/maria-alex-chakola-090005292) Tj ET
+BT /F1 8.40 Tf 270.47 720.00 Td (github.com/mac535) Tj ET
+BT /F2 9.60 Tf 42.00 707.00 Td (PROFESSIONAL SUMMARY) Tj ET
+0.70 w 42.00 704.00 m 570.00 704.00 l S
+BT /F1 8.60 Tf 42.00 693.00 Td (Detail-oriented IT undergraduate at CUSAT \(GPA 8.75\) with hands-on experience in full-stack web development, mobile app development, and) Tj ET
+BT /F1 8.60 Tf 42.00 682.50 Td (IoT systems. Proven track record across 4 internships - including robotics and app development - and multiple hackathon wins. Proficient in) Tj ET
+BT /F1 8.60 Tf 42.00 672.00 Td (Java, JavaScript/Node.js, React, Flutter, and SQL/NoSQL databases. Currently a Web Developer Intern at Curiefy, building and maintaining a) Tj ET
+BT /F1 8.60 Tf 42.00 661.50 Td (portal for Kerala's government schools.) Tj ET
+BT /F2 9.60 Tf 42.00 644.00 Td (EDUCATION) Tj ET
+0.70 w 42.00 641.00 m 570.00 641.00 l S
+BT /F2 9.00 Tf 42.00 630.00 Td (B.Tech in Information Technology) Tj ET
+BT /F1 9.00 Tf 495.66 630.00 Td (Aug 2023 - Present) Tj ET
+BT /F1 8.60 Tf 42.00 618.80 Td (Cochin University of Science and Technology \(CUSAT\) | Aggregate GPA: 8.75) Tj ET
+BT /F2 8.50 Tf 42.00 608.30 Td (Relevant Coursework:) Tj ET
+BT /F1 8.50 Tf 135.80 608.30 Td (Software Engineering, Agile Project Methodology, Software Design & Architecture, DBMS, DSA, OOP) Tj ET
+BT /F1 8.60 Tf 42.00 597.80 Td (Higher Secondary \(12th\) | Hari Sri Vidya Nidhi School, Thrissur | Topper in CS \(Java\) - 100%) Tj ET
+BT /F1 8.60 Tf 523.56 597.80 Td (2023 | 87.6%) Tj ET
+BT /F2 9.60 Tf 42.00 579.60 Td (TECHNICAL SKILLS) Tj ET
+0.70 w 42.00 576.60 m 570.00 576.60 l S
+BT /F2 8.60 Tf 42.00 565.60 Td (Languages:) Tj ET
+BT /F1 8.60 Tf 93.70 565.60 Td (Java \(OOP, DSA\), Dart, JavaScript, TypeScript, Python, PHP, C, C++) Tj ET
+BT /F2 8.60 Tf 42.00 555.10 Td (Frontend / Backend:) Tj ET
+BT /F1 8.60 Tf 130.88 555.10 Td (Flutter & Dart \(Android/iOS builds\), React, HTML5, CSS3 / Node.js, Express, REST APIs, Razorpay \(payments\),) Tj ET
+BT /F1 8.60 Tf 42.00 544.60 Td (Firebase, PHP) Tj ET
+BT /F2 8.60 Tf 42.00 534.10 Td (Databases:) Tj ET
+BT /F1 8.60 Tf 92.16 534.10 Td (MySQL/SQL, MongoDB, Firebase Realtime DB, PostgreSQL) Tj ET
+BT /F2 8.60 Tf 42.00 523.60 Td (Tools:) Tj ET
+BT /F1 8.60 Tf 72.31 523.60 Td (Git/GitHub, Docker, Kubernetes, Jenkins \(CI/CD workshop\), AWS \(EC2, S3\), MATLAB, Microsoft Office) Tj ET
+BT /F2 8.60 Tf 42.00 513.10 Td (SDLC & Delivery:) Tj ET
+BT /F1 8.60 Tf 119.90 513.10 Td (SDLC, Agile methodology, application deployment, technical documentation \(SRS\)) Tj ET
+BT /F2 8.60 Tf 42.00 502.60 Td (Testing & Support:) Tj ET
+BT /F1 8.60 Tf 125.10 502.60 Td (Unit testing, code review, manual testing, API testing \(Postman\), debugging, live user issue resolution, data validation) Tj ET
+BT /F2 9.60 Tf 42.00 485.10 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.70 w 42.00 482.10 m 570.00 482.10 l S
+BT /F2 9.00 Tf 42.00 471.10 Td (Web Developer Intern | Curiefy) Tj ET
+BT /F1 9.00 Tf 495.66 471.10 Td (Jun 2026 - Present) Tj ET
+BT /F2 8.70 Tf 48.00 459.90 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 459.90 Td (Built a full-stack government school portal \(React, Node.js, PostgreSQL\) for Kerala's Stream Hub initiative and deployed it on AWS) Tj ET
+BT /F1 8.70 Tf 57.00 449.40 Td (\(EC2, S3\).) Tj ET
+BT /F2 8.70 Tf 48.00 438.90 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 438.90 Td (Implemented role-based access for Experts and Admins; my suggested Admin/Expert split shaped the final design.) Tj ET
+BT /F2 8.70 Tf 48.00 428.40 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 428.40 Td (Test, debug and maintain the live portal, fixing errors reported by its 23 expert users; secured it with JWT authentication and Zod) Tj ET
+BT /F1 8.70 Tf 57.00 417.90 Td (validation.) Tj ET
+BT /F2 8.70 Tf 48.00 407.40 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 407.40 Td (Validate expert file uploads to keep records accurate, as expert payments depend on them.) Tj ET
+BT /F2 9.00 Tf 42.00 394.90 Td (Game Development Intern | RexTech Studios) Tj ET
+BT /F1 9.00 Tf 488.82 394.90 Td (May 2025 - Jun 2025) Tj ET
+BT /F2 8.70 Tf 48.00 383.70 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 383.70 Td (Built animations and UI enhancements; contributed to cross-functional technical areas beyond core game dev.) Tj ET
+BT /F2 9.00 Tf 42.00 371.20 Td (Robotics Software Intern | Horizon, CUSAT) Tj ET
+BT /F1 9.00 Tf 490.26 371.20 Td (Mar 2025 - Jun 2025) Tj ET
+BT /F2 8.70 Tf 48.00 360.00 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 360.00 Td (Developed rover mapping and control systems using ROS2, LIDAR, and ZED2 depth cameras.) Tj ET
+BT /F2 9.00 Tf 42.00 347.50 Td (App Development Intern | Keltron, Kochi) Tj ET
+BT /F1 9.00 Tf 488.82 347.50 Td (May 2024 - Jun 2024) Tj ET
+BT /F2 8.70 Tf 48.00 336.30 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 336.30 Td (Delivered a fully functional cross-platform To-Do productivity app in Flutter/Dart with MVC architecture.) Tj ET
+BT /F2 9.60 Tf 42.00 318.80 Td (PROJECTS) Tj ET
+0.70 w 42.00 315.80 m 570.00 315.80 l S
+BT /F2 8.70 Tf 42.00 304.80 Td (SHACA - Community Tool Rental App |) Tj ET
+BT /F1 8.70 Tf 208.45 304.80 Td (Flutter, Dart, Firebase) Tj ET
+BT /F2 8.70 Tf 48.00 294.30 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 294.30 Td (Cross-platform mobile app enabling gated-community residents to list, discover, and borrow tools from neighbours.) Tj ET
+BT /F2 8.70 Tf 48.00 283.80 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 283.80 Td (Implemented real-time database, authentication, cloud storage, availability tracking, request/approval flows, and Razorpay payment) Tj ET
+BT /F1 8.70 Tf 57.00 273.30 Td (integration.) Tj ET
+BT /F2 8.70 Tf 42.00 262.80 Td (Attendance Tracker |) Tj ET
+BT /F1 8.70 Tf 133.61 262.80 Td (React, Firebase, ESP32 \(IoT\)) Tj ET
+BT /F2 8.70 Tf 48.00 252.30 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 252.30 Td (Real-time IoT attendance system with a React frontend and Firebase backend, with ESP32 hardware integration.) Tj ET
+BT /F2 8.70 Tf 42.00 241.80 Td (E-Vote System |) Tj ET
+BT /F1 8.70 Tf 116.27 241.80 Td (JavaScript, Gun.js | 1st Prize - Incepto Hackathon) Tj ET
+BT /F2 8.70 Tf 48.00 231.30 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 231.30 Td (Decentralized, tamper-proof e-voting system using Gun.js for real-time distributed data sync; beat 20+ competing teams.) Tj ET
+BT /F2 8.70 Tf 42.00 220.80 Td (PostureSync |) Tj ET
+BT /F1 8.70 Tf 104.77 220.80 Td (React, TypeScript, MediaPipe | Team project) Tj ET
+BT /F2 8.70 Tf 48.00 210.30 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 210.30 Td (Chrome extension tracking posture and blink rate via local webcam, flagging habits linked to neck and eye strain.) Tj ET
+BT /F2 9.60 Tf 42.00 192.80 Td (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+0.70 w 42.00 189.80 m 570.00 189.80 l S
+BT /F2 8.70 Tf 48.00 178.80 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 178.80 Td (Full Stack Open - University of Helsinki; Data Science & Engineering - IIT Madras, NPTEL; DevOps Workshop - CUSAT) Tj ET
+BT /F2 8.70 Tf 48.00 168.30 Td (-) Tj ET
+BT /F1 8.70 Tf 57.00 168.30 Td (GHCI Student Scholar \(2025 & 2027\); FOSS India 2026 Diversity Scholar; Leadership - Junior School Captain) Tj ET
+BT /F2 9.60 Tf 42.00 150.80 Td (CLUBS & ACTIVITIES) Tj ET
+0.70 w 42.00 147.80 m 570.00 147.80 l S
+BT /F1 8.50 Tf 42.00 136.80 Td (SEDS CUSAT - Tech Team | TEDx CUSAT - Sponsorship Team | Vibhava - Executive Committee | Hack Europa - Organiser) Tj ET
 endstream
 endobj
 5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
 xref
-0 6
+0 7
 0000000000 65535 f 
-0000000105 00000 n 
-0000000154 00000 n 
-0000000211 00000 n 
-0000000337 00000 n 
-0000000535 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000007852 00000 n 
+0000007922 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 7 /Root 1 0 R >>
 startxref
-605
+7997
 %%EOF
